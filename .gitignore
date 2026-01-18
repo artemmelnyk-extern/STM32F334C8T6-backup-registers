@@ -1,0 +1,33 @@
+# Build artifacts
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.list
+*.elf
+
+# IDE settings
+.settings/
+.metadata
+.project
+.cproject
+
+# Workspace files
+workspace/
+
+# Debug build intermediate files (keep hex)
+STM32CubeIDE/Debug/*.o
+STM32CubeIDE/Debug/*.d
+STM32CubeIDE/Debug/*.su
+STM32CubeIDE/Debug/*.cyclo
+STM32CubeIDE/Debug/*.map
+STM32CubeIDE/Debug/*.list
+STM32CubeIDE/Debug/*.elf
+STM32CubeIDE/Debug/Application/
+STM32CubeIDE/Debug/Drivers/
+
+# Keep makefiles and hex file
+!STM32CubeIDE/Debug/makefile
+!STM32CubeIDE/Debug/*.mk
+!STM32CubeIDE/Debug/*.hex
